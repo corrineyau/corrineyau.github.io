@@ -1,1 +1,219 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Corrine Yau | Personal Website</title><style>body{font-family:Arial,sans-serif;max-width:1000px;margin:auto;padding:40px;line-height:1.6;color:#222}h1,h2{color:#1f4e79}.section{margin-top:40px}.card{border:1px solid #ddd;padding:20px;border-radius:10px;margin-bottom:15px}.tag{display:inline-block;background:#eef3f8;padding:4px 10px;border-radius:20px;margin:3px}</style></head><body><h1>Corrine Yau</h1><p>Penultimate-year BBA student in Accounting and Finance at The University of Hong Kong. Interested in banking, financial regulation, corporate governance and data analytics.</p><p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/corrine-yau-990851264">Profile</a></p><div class="section"><h2>Education</h2><div class="card"><b>The University of Hong Kong</b><br>BBA in Accounting and Finance (Expected 2027)<br>CGPA: 3.69 | Dean's Honours List</div></div><div class="section"><h2>Experience</h2><div class="card"><b>Hong Kong Monetary Authority (HKMA)</b> – Banking Supervision Summer Intern (2026)<ul><li>Led benchmarking of climate risk management frameworks.</li><li>Supported supervisory analysis across 176 Authorized Institutions.</li><li>Reviewed climate-related disclosures of Hong Kong banks.</li></ul></div><div class="card"><b>Dah Sing Bank</b> – Business & Retail Banking Summer Intern (2025)</div><div class="card"><b>Bloomberg Academy</b> – Analytics & Sales Program (2025)</div><div class="card"><b>Hong Kong Trade Development Council (HKTDC)</b> – Summer Intern (2024)</div></div><div class="section"><h2>Projects</h2><div class="card"><b>The Impact of Director Tenure on Earnings Quality and Stock Performance</b><p>ACCT3112 Final Project examining whether director tenure influences earnings quality and stock performance using empirical analysis in R.</p><p><i>Project report coming soon.</i></p></div></div><div class="section"><h2>Skills</h2><span class="tag">R</span><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Bloomberg Terminal</span><span class="tag">Excel</span></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrine Yau | Personal Website</title>
+<style>
+  :root{
+    --bg:#ffffff; --panel:#f6f8fa; --text:#1f2328; --muted:#59636e; --line:#d8dee4;
+    --accent:#1f4e79; --accent-soft:#e8f0f8; --tag:#eef1f4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0d1117; --panel:#161b22; --text:#e6edf3; --muted:#9198a1; --line:#30363d;
+      --accent:#79b8ff; --accent-soft:#1b2a3a; --tag:#21262d; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 16px;max-width:1040px;margin:0 auto}
+  nav .brand{font-weight:700;color:var(--text);white-space:nowrap;margin-right:auto}
+  nav a{white-space:nowrap;font-size:15px}
+  .layout{max-width:1040px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:240px 1fr;gap:48px}
+  aside{position:sticky;top:76px;align-self:start}
+  .avatar{width:120px;height:120px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;margin-bottom:14px;
+    overflow:hidden;border:2px solid var(--line)}
+  .avatar img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+  aside h2{margin:0;font-size:22px} aside p{margin:6px 0;color:var(--muted);font-size:14px}
+  aside ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px} aside li{margin:6px 0}
+  main section{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+  main section:last-child{border-bottom:0}
+  h1{font-size:34px;line-height:1.2;margin:0 0 6px}
+  h3.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .lead{font-size:18px;color:var(--muted);margin:0 0 16px}
+  .targets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+  .targets li{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{border:1px solid var(--accent);padding:8px 16px;border-radius:6px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:var(--bg)}
+  .item{margin-bottom:22px} .item:last-child{margin-bottom:0}
+  .item-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+  .item h4{margin:0;font-size:17px} .when{color:var(--muted);font-size:14px}
+  .item .role{color:var(--muted);font-size:15px;margin:2px 0 6px}
+  .item ul{margin:6px 0 0;padding-left:20px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column}
+  .card h4{margin:0 0 6px;font-size:17px}
+  .card p{margin:0 0 10px;font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .tags span{background:var(--tag);border-radius:4px;padding:2px 8px;font-size:12px;color:var(--muted)}
+  .card .links{margin-top:auto;font-size:14px;display:flex;gap:14px}
+  .ph{background:#fff4d6;color:#5c4400;padding:0 4px;border-radius:3px;font-size:.92em}
+  .skills{display:grid;grid-template-columns:140px 1fr;gap:6px 16px;margin:0}
+  .skills dt{font-weight:600} .skills dd{margin:0}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr;gap:24px;padding-top:24px}
+    aside{position:static;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .avatar{width:80px;height:80px;font-size:28px;margin:0}
+    aside ul{width:100%;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px} aside li{margin:0}
+    h1{font-size:28px}
+    .skills{grid-template-columns:1fr} .skills dd{margin-bottom:8px}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Corrine Yau</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#leadership">Leadership</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<div class="layout" id="top">
+  <aside>
+    <div class="avatar">
+      <img src="data:image/jpeg;base64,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" alt="Portrait of Corrine Yau">
+    </div>
+    <div>
+      <h2>Yau Nga Sze, Corrine</h2>
+      <p>BBA (Accounting &amp; Finance)<br>The University of Hong Kong, 2027</p>
+      <p>Hong Kong</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/corrineyau" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/corrine-yau-990851264" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:nsyau@connect.hku.hk">Email</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <section>
+      <h1>Hi, I'm Corrine.</h1>
+      <p class="lead">Final-year BBA (Accounting &amp; Finance) student at HKU (CGPA 3.69, Dean's Honours List). I use R, Python, Power BI, and Tableau to turn financial and regulatory data into clear insights.</p>
+      <ul class="targets">
+        <li>Banking &amp; Supervision</li>
+        <li>Data Analytics</li>
+        <li>Corporate Finance</li>
+      </ul>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn" href="https://github.com/corrineyau" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="#contact">Email Me</a>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h3 class="sec">Experience</h3>
+
+      <div class="item">
+        <div class="item-head"><h4>Hong Kong Monetary Authority (HKMA) &mdash; Banking Supervision Summer Intern</h4><span class="when">June to August 2026</span></div>
+        <ul>
+          <li>Led a benchmarking project comparing HKMA and European Central Bank climate risk management frameworks, identifying supervisory gaps and presenting policy recommendations to senior management.</li>
+          <li>Supported a supervisory data project covering 176 Authorized Institutions by integrating S&amp;P climate, regulatory, and granular loan datasets, building mapping tables, and analyzing risk exposure patterns.</li>
+          <li>Reviewed and assessed Hong Kong banks' climate-related disclosures, benchmarking practices across institutions and flagging areas requiring further supervisory attention.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head"><h4>Dah Sing Bank &mdash; Business and Retail Banking Summer Intern</h4><span class="when">June to August 2025</span></div>
+        <ul>
+          <li>Assisted Relationship Managers in servicing SME clients through credit analysis and KYC reviews.</li>
+          <li>Participated in client meetings and portfolio reviews, developing an understanding of SME financing needs, banking products, and relationship management practices.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head"><h4>Bloomberg Academy &mdash; Analytics and Sales (Training Program)</h4><span class="when">June 2025</span></div>
+        <ul>
+          <li>Selected as 1 of 13 attendees from over 3,000 applicants for the Hong Kong session.</li>
+          <li>Gained hands-on proficiency in Bloomberg Terminal functionalities for financial data analysis and delivered a team pitch on a Bloomberg Terminal function to enhance client workflows.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head"><h4>Hong Kong Trade Development Council (HKTDC) &mdash; Summer Intern</h4><span class="when">May to July 2024</span></div>
+        <ul>
+          <li>Processed payroll and prepared data-driven reports using HRIS.</li>
+          <li>Supported recruitment by scheduling interviews, drafting contracts, and onboarding new hires.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h3 class="sec">Projects</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Board Tenure, Earnings Quality &amp; Future Firm Performance</h4>
+          <div class="tags"><span>R</span><span>fixest</span><span>WRDS</span><span>Panel Regression</span></div>
+          <p>Does longer board tenure strengthen oversight or weaken independence? Analyzed 18,304 U.S. firm-years (ISS Directors, Compustat, CRSP) using fixed-effects regressions.</p>
+          <p><strong>Finding:</strong> Longer board tenure is associated with lower total accruals (<em>p</em> &lt; 0.01), higher 12-month stock returns (<em>p</em> &lt; 0.05), and higher future ROA (<em>p</em> &lt; 0.01).</p>
+          <div class="links">
+            <a href="https://corrineyau.github.io/director-tenure-earnings-quality/" target="_blank" rel="noopener">Live report</a>
+            <a href="https://github.com/corrineyau/director-tenure-earnings-quality" target="_blank" rel="noopener">Code on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h4>Climate Risk Exposure Mapping Across HK Banks</h4>
+          <div class="tags"><span>Data Integration</span><span>Risk Analytics</span><span>HKMA</span></div>
+          <p>Integrated S&amp;P climate, regulatory, and granular loan datasets across 176 Authorized Institutions to benchmark climate-related disclosures and analyze sector-wide exposure patterns.</p>
+          <p><strong>Impact:</strong> Identified supervisory gaps against ECB frameworks and flagged disclosure areas for senior management review.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <h3 class="sec">Education</h3>
+      <div class="item">
+        <div class="item-head"><h4>The University of Hong Kong (HKU)</h4><span class="when">September 2023 to June 2027 (Expected)</span></div>
+        <div class="role">BBA in Accounting and Finance &mdash; CGPA: 3.69 | Dean's Honours List</div>
+        <ul>
+          <li>Future Leader Scholar, HKU Business School &mdash; Thomas Kwok and Family Scholarship.</li>
+          <li>HKU Student Ambassador for BBA (Accounting &amp; Finance) Programme.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <h3 class="sec">Leadership</h3>
+      <div class="item">
+        <div class="item-head"><h4>Member, Social Service Group, HKU</h4><span class="when">September 2023 to Present</span></div>
+        <ul>
+          <li>Volunteer in local communities by providing direct support and services.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>Marketing &amp; Outreach Director, Thrive Finance (NPO)</h4><span class="when">September 2022 to August 2025</span></div>
+        <ul>
+          <li>Led content and outreach strategies for finance-related events and educational initiatives.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h3 class="sec">Skills</h3>
+      <dl class="skills">
+        <dt>Data &amp; coding</dt><dd>R Programming, Python, Bloomberg Terminal</dd>
+        <dt>Tools</dt><dd>Power BI, Tableau, Microsoft Office</dd>
+        <dt>Languages</dt><dd>English, Cantonese, Mandarin (Fluent)</dd>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h3 class="sec">Contact</h3>
+      <p>I'm looking for graduate roles starting in 2027. The fastest way to reach me is by email: <a href="mailto:nsyau@connect.hku.hk">nsyau@connect.hku.hk</a></p>
+    </section>
+  </main>
+</div>
+
+<footer>Built with GitHub Pages. Last updated December 2026.</footer>
+</body>
+</html>
